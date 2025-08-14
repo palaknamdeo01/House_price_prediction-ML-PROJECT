@@ -1,15 +1,23 @@
-# House_price_prediction-ML-PROJECT
-End-to-end machine learning pipeline for estimating real estate prices.
-A machine learning project to predict house prices based on features like location, size, number of bedrooms/bathrooms, and renovation year.  
-Built with **Python**, **Pandas**, **Matplotlib**, and **Scikit-learn**.
+Diabetes Prediction Using Machine Learning
 
----
+This project uses machine learning to predict whether a person is likely to have diabetes based on health-related attributes such as age, BMI, blood pressure, glucose level, and insulin levels. The dataset used is the Pima Indians Diabetes Dataset from the UCI Machine Learning Repository.
 
-## 📌 Features
-- Data preprocessing and cleaning
-- Exploratory Data Analysis (EDA) with visualizations
-- Feature engineering for better model performance
-- Regression model training and evaluation
-- Prediction on new/unseen data
+📌 Features
 
----
+Data Preprocessing — Handling missing values, scaling, and encoding.
+
+Exploratory Data Analysis (EDA) — Statistical insights and visualizations to understand the dataset.
+
+Model Training — Multiple ML algorithms tested, with the best-performing model selected.
+
+Performance Metrics — Evaluation using accuracy, precision, recall, F1-score, and ROC-AUC.
+
+🛠 Tech Stack
+
+Python 3
+
+Pandas, NumPy — Data handling
+
+Matplotlib, Seaborn — Visualization
+
+Scikit-learn — Machine learning models and metrics.
